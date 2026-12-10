@@ -1,0 +1,67 @@
+# Normalize text files to LF unless a rule below says otherwise.
+* text=auto eol=lf
+
+# Godot source and text resources
+*.gd text eol=lf
+*.gdshader text eol=lf
+*.gdshaderinc text eol=lf
+*.tscn text eol=lf
+*.tres text eol=lf
+*.godot text eol=lf
+*.uid text eol=lf
+*.import text eol=lf
+*.cfg text eol=lf
+*.cs text eol=lf
+
+# Common text and configuration
+*.json text eol=lf
+*.xml text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.toml text eol=lf
+*.ini text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.csv text eol=lf
+*.sh text eol=lf
+*.ps1 text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Images and other binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.bmp binary
+*.tga binary
+*.dds binary
+*.exr binary
+*.hdr binary
+*.psd binary
+*.kra binary
+*.svg text eol=lf
+
+# 3D assets
+*.blend binary
+*.fbx binary
+*.glb binary
+*.gltf text eol=lf
+*.obj text eol=lf
+*.mtl text eol=lf
+*.bin binary
+
+# Audio and video
+*.wav binary
+*.ogg binary
+*.mp3 binary
+*.flac binary
+*.mp4 binary
+*.mov binary
+*.webm binary
+
+# Godot binary resources and scenes
+*.scn binary
+*.res binary
+*.mesh binary
+*.ctex binary

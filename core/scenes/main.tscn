@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://ciws43dqi2tx7"]
+
+[ext_resource type="Script" uid="uid://cfe5imqar5uaj" path="res://core/scripts/main.gd" id="1_main"]
+
+[node name="Main" type="Node2D" unique_id=276819364]
+script = ExtResource("1_main")
+
+[node name="Message" type="Label" parent="." unique_id=1259677954]
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 600.0
+offset_bottom = 64.0
+text = "Godot project ready"

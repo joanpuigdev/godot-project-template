@@ -1,0 +1,63 @@
+# Godot generated data
+.godot/
+.import/
+export.cfg
+export_credentials.cfg
+*.tmp
+*.translation
+
+# Build and export output
+/build/
+/builds/
+/export/
+/exports/
+/dist/
+
+# C# / .NET generated files
+.mono/
+mono_crash.*.json
+**/bin/
+**/obj/
+*.csproj.user
+
+# Editors
+.idea/
+.vs/
+*.suo
+*.user
+*.swp
+*.swo
+*~
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/README.md
+
+# Operating systems
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.directory
+.Trash-*
+
+# Logs and temporary files
+*.log
+*.bak
+*.temp
+/logs/
+/tmp/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p12
+*.pfx
