@@ -17,3 +17,7 @@ Git and text formatting are configured in `.gitignore`, `.gitattributes`, and `.
 - `features/` — game features grouped by function. Each feature can contain its own scenes, scripts, and resources.
 
 Feature folders start empty. Create a folder when that feature is introduced; for example, `features/player/` can contain the player scene and its script together.
+
+## License
+
+This template is available under the [MIT License](LICENSE).
